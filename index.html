@@ -32,7 +32,7 @@
   --s6:3rem; --s7:4rem; --s8:5.5rem; --s9:7.5rem;
 
   /* type scale */
-  --t-display:clamp(3rem,8.2vw,5.75rem);
+  --t-display:clamp(2.6rem,4.9vw,3.75rem);
   --t-h2:clamp(2rem,4.4vw,3.15rem);
   --t-h3:clamp(1.25rem,2vw,1.5rem);
   --t-lead:clamp(1.05rem,1.6vw,1.3rem);
@@ -159,19 +159,19 @@ a{color:inherit}
 
 .hero-grid{display:grid;gap:var(--s7);padding-block:var(--s8) var(--s8)}
 @media(min-width:980px){
-  .hero-grid{grid-template-columns:1.15fr .85fr;align-items:center;gap:var(--s7);padding-block:var(--s9)}
+  .hero-grid{grid-template-columns:1.05fr .95fr;align-items:center;gap:var(--s7);padding-block:var(--s9)}
 }
-.hero h1{font-size:var(--t-display);font-weight:700;letter-spacing:-.03em;line-height:1.02;color:#fff;margin-top:var(--s3);text-wrap:balance}
+.hero h1{font-size:var(--t-display);font-weight:700;letter-spacing:-.025em;line-height:1.1;color:#fff;margin-top:var(--s3);text-wrap:balance;max-width:18ch}
 .hero h1 em{font-style:normal;color:var(--accent-soft)}
 
 /* hand-drawn underline swash — draws once on load, then stays */
 .swash{position:relative;display:inline-block;white-space:nowrap}
 .swash svg{
-  position:absolute;left:-2%;bottom:-.28em;width:104%;height:.34em;
+  position:absolute;left:-2%;bottom:-.13em;width:104%;height:.24em;
   overflow:visible;pointer-events:none;
 }
 .swash path{
-  fill:none;stroke:var(--accent-soft);stroke-width:7;
+  fill:none;stroke:var(--accent-soft);stroke-width:8;
   stroke-linecap:round;stroke-linejoin:round;
   stroke-dasharray:340;stroke-dashoffset:340;
   animation:swash-draw 1s cubic-bezier(.65,0,.35,1) .35s forwards;
@@ -409,7 +409,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent-s
   border:1px solid rgba(255,255,255,.16);
   box-shadow:0 40px 80px -40px rgba(0,0,0,.75);
 }
-@media(min-width:980px){.hero-figure{aspect-ratio:3/4}}
+@media(min-width:980px){.hero-figure{aspect-ratio:2/3}}
 .hero-figure img{
   width:100%;height:112%;object-fit:cover;object-position:60% 40%;
   will-change:transform;
@@ -420,10 +420,21 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent-s
 }
 .float-card{margin-top:calc(var(--s4) * -1.6);margin-inline:var(--s3);position:relative;z-index:2}
 @media(min-width:980px){
-  .float-card{position:absolute;left:calc(var(--s5) * -1);bottom:var(--s5);margin:0;max-width:22rem}
+  /* hang the card off the lower-left corner so the photo stays visible */
+  .float-card{position:absolute;left:calc(var(--s6) * -1);bottom:calc(var(--s5) * -1);margin:0;width:18.5rem}
 }
 .float-card .glass{padding:var(--s4)}
 @media(min-width:768px){.float-card .glass{padding:var(--s5)}}
+/* the floating card is a hook, not a panel — keep it compact */
+@media(min-width:980px){
+  .float-card .glass{padding:var(--s4)}
+  .float-card .glass h2{font-size:1.15rem;line-height:1.15}
+  .float-card .glass-sub{margin-top:.5rem;font-size:var(--t-micro);line-height:1.5}
+  .float-card .check-list{margin-top:var(--s3);gap:.55rem}
+  .float-card .check-list li{font-size:var(--t-micro);line-height:1.4}
+  .float-card .check-list svg{width:15px;height:15px}
+  .float-card .btn{margin-top:var(--s3)!important;padding:.65rem 1rem;font-size:var(--t-micro)}
+}
 
 /* ---------- how it works ---------- */
 .steps{display:grid;gap:var(--s5);counter-reset:step}
@@ -671,11 +682,11 @@ body{padding-bottom:84px}
         <aside class="float-card">
           <div class="glass">
             <h2>The 30-minute call teardown</h2>
-            <p class="glass-sub">Send me five recorded calls. I mark the second you lost each one and tell you what to say instead.</p>
+            <p class="glass-sub">Send five recorded calls. I'll mark the second each one turned.</p>
             <ul class="check-list">
-              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Where your opener loses the room</li>
-              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>The brush-off you're accepting too early</li>
-              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Two changes for your next dial, free</li>
+              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Where your opener loses them</li>
+              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>The brush-off you accept too early</li>
+              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Two fixes for Monday</li>
             </ul>
             <a class="btn btn-primary" href="#quote" style="width:100%;margin-top:var(--s4)">Claim my teardown</a>
           </div>
