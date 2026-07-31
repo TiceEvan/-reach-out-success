@@ -1,0 +1,1264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reach Out Success — Outbound Coaching for SDRs</title>
+<meta name="description" content="Coaching for SDRs, sales leads, and solo consultants who cold call. We work off your real recordings — small business to enterprise. Remote, based in Dallas–Fort Worth.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ---------- tokens ---------- */
+:root{
+  --paper:#f6f7f9;
+  --paper-2:#ffffff;
+  --slate-950:#14171b;
+  --slate-900:#1b1f25;
+  --slate-800:#272d35;
+  --slate-600:#4d5661;
+  --slate-500:#6b7480;
+  --slate-300:#c3cad2;
+  --slate-200:#dde2e8;
+  --slate-100:#eaeef2;
+
+  --accent:#bf5a3c;
+  --accent-deep:#96412a;
+  --accent-soft:#e9a98f;
+  --accent-wash:#f6e7e0;
+
+  /* spacing scale */
+  --s1:.5rem; --s2:.75rem; --s3:1rem; --s4:1.5rem; --s5:2rem;
+  --s6:3rem; --s7:4rem; --s8:5.5rem; --s9:7.5rem;
+
+  /* type scale */
+  --t-display:clamp(3rem,8.2vw,5.75rem);
+  --t-h2:clamp(2rem,4.4vw,3.15rem);
+  --t-h3:clamp(1.25rem,2vw,1.5rem);
+  --t-lead:clamp(1.05rem,1.6vw,1.3rem);
+  --t-body:1.0625rem;
+  --t-small:.9375rem;
+  --t-micro:.75rem;
+
+  --radius:18px;
+  --radius-lg:26px;
+  --maxw:1140px;
+  --shadow-sm:0 1px 2px rgba(20,23,27,.05), 0 8px 24px -12px rgba(20,23,27,.18);
+  --shadow-md:0 2px 4px rgba(20,23,27,.05), 0 22px 48px -20px rgba(20,23,27,.28);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:96px; -webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--slate-800);
+  font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:var(--t-body);
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{display:block;max-width:100%}
+h1,h2,h3{font-family:"Fraunces","Iowan Old Style",Georgia,serif;font-weight:600;line-height:1.06;letter-spacing:-.02em;color:var(--slate-950);margin:0}
+p{margin:0}
+a{color:inherit}
+
+.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:var(--s4)}
+@media(min-width:768px){.wrap{padding-inline:var(--s6)}}
+
+.eyebrow{
+  font-size:var(--t-micro);text-transform:uppercase;letter-spacing:.16em;
+  font-weight:600;color:var(--accent-deep);
+}
+.section{padding-block:var(--s8)}
+@media(min-width:768px){.section{padding-block:var(--s9)}}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+  font-size:var(--t-small);font-weight:600;letter-spacing:.01em;
+  padding:.8rem 1.35rem;border-radius:999px;border:1px solid transparent;
+  text-decoration:none;cursor:pointer;
+  transition:transform .22s cubic-bezier(.22,.61,.36,1), box-shadow .22s ease, background-color .22s ease, color .22s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 22px -12px rgba(191,90,60,.9)}
+.btn-primary:hover{background:var(--accent-deep);transform:translateY(-2px);box-shadow:0 18px 30px -16px rgba(150,65,42,.95)}
+.btn-ghost{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.btn-lg{padding:1rem 1.75rem;font-size:1rem}
+
+/* ---------- top quote bar ---------- */
+.quote-bar{
+  background:var(--paper-2);
+  border-bottom:1px solid var(--slate-200);
+  text-align:center;
+}
+.quote-bar p{
+  font-family:"Dancing Script","Segoe Script","Brush Script MT",cursive;
+  font-weight:600;
+  font-size:clamp(1.3rem,3.4vw,1.95rem);
+  line-height:1.35;
+  color:var(--accent-deep);
+  padding-block:var(--s4);
+  margin-inline:auto;
+  max-width:30ch;
+  letter-spacing:.01em;
+}
+@media(min-width:768px){
+  .quote-bar p{max-width:none;padding-block:var(--s4) calc(var(--s4) + .25rem)}
+}
+
+/* ---------- nav ---------- */
+.nav{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,247,249,.82);
+  backdrop-filter:blur(14px) saturate(140%);
+  -webkit-backdrop-filter:blur(14px) saturate(140%);
+  border-bottom:1px solid var(--slate-200);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);padding-block:.85rem}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-weight:600;letter-spacing:-.01em;color:var(--slate-950)}
+.brand-mark{width:30px;height:30px;flex:none;color:var(--accent)}
+.brand-name{font-family:"Fraunces",Georgia,serif;font-size:1.0625rem}
+.brand-name span{color:var(--accent)}
+.nav-links{display:none;gap:var(--s5);list-style:none;margin:0;padding:0}
+.nav-links a{
+  text-decoration:none;font-size:var(--t-small);font-weight:500;color:var(--slate-600);
+  padding-block:.35rem;position:relative;transition:color .2s ease;
+}
+.nav-links a::after{
+  content:"";position:absolute;left:0;right:100%;bottom:0;height:1.5px;background:var(--accent);
+  transition:right .28s cubic-bezier(.22,.61,.36,1);
+}
+.nav-links a:hover{color:var(--slate-950)}
+.nav-links a:hover::after{right:0}
+.nav-mobile{display:flex;justify-content:space-between;gap:var(--s2);list-style:none;margin:0;padding:0 0 .7rem}
+.nav-mobile a{text-decoration:none;font-size:var(--t-micro);text-transform:uppercase;letter-spacing:.1em;font-weight:600;color:var(--slate-500)}
+@media(min-width:900px){
+  .nav-links{display:flex}
+  .nav-mobile{display:none}
+  .nav-inner{padding-block:1.1rem}
+}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:var(--slate-950);color:#fff;isolation:isolate}
+.hero-mesh{position:absolute;inset:-20%;z-index:-2;
+  background:
+    radial-gradient(50% 45% at 18% 22%, rgba(191,90,60,.55), transparent 70%),
+    radial-gradient(45% 40% at 82% 18%, rgba(84,104,128,.5), transparent 72%),
+    radial-gradient(55% 50% at 68% 88%, rgba(150,65,42,.42), transparent 70%),
+    radial-gradient(60% 55% at 12% 92%, rgba(46,56,68,.85), transparent 72%);
+}
+.blob{position:absolute;z-index:-1;border-radius:50%;filter:blur(80px);opacity:.55;will-change:transform}
+.blob-a{width:44vw;height:44vw;min-width:320px;min-height:320px;left:-8vw;top:-6vw;background:#bf5a3c;animation:drift-a 26s ease-in-out infinite alternate}
+.blob-b{width:38vw;height:38vw;min-width:280px;min-height:280px;right:-6vw;top:8vh;background:#54687f;opacity:.5;animation:drift-b 32s ease-in-out infinite alternate}
+.blob-c{width:34vw;height:34vw;min-width:240px;min-height:240px;left:38%;bottom:-14vw;background:#e08b64;opacity:.34;animation:drift-c 38s ease-in-out infinite alternate}
+@keyframes drift-a{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(7%,9%,0) scale(1.12)}}
+@keyframes drift-b{from{transform:translate3d(0,0,0) scale(1.05)}to{transform:translate3d(-9%,6%,0) scale(.94)}}
+@keyframes drift-c{from{transform:translate3d(0,0,0) scale(.95)}to{transform:translate3d(-6%,-10%,0) scale(1.1)}}
+
+.hero-grid{display:grid;gap:var(--s7);padding-block:var(--s8) var(--s8)}
+@media(min-width:980px){
+  .hero-grid{grid-template-columns:1.15fr .85fr;align-items:center;gap:var(--s7);padding-block:var(--s9)}
+}
+.hero h1{font-size:var(--t-display);font-weight:700;letter-spacing:-.03em;line-height:1.02;color:#fff;margin-top:var(--s3);text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--accent-soft)}
+
+/* hand-drawn underline swash — draws once on load, then stays */
+.swash{position:relative;display:inline-block;white-space:nowrap}
+.swash svg{
+  position:absolute;left:-2%;bottom:-.28em;width:104%;height:.34em;
+  overflow:visible;pointer-events:none;
+}
+.swash path{
+  fill:none;stroke:var(--accent-soft);stroke-width:7;
+  stroke-linecap:round;stroke-linejoin:round;
+  stroke-dasharray:340;stroke-dashoffset:340;
+  animation:swash-draw 1s cubic-bezier(.65,0,.35,1) .35s forwards;
+}
+@keyframes swash-draw{to{stroke-dashoffset:0}}
+.hero-lead{font-size:var(--t-lead);color:rgba(255,255,255,.76);max-width:33ch;margin-top:var(--s4)}
+.hero .eyebrow{color:var(--accent-soft)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:var(--s3);margin-top:var(--s5)}
+.hero-note{display:flex;align-items:center;gap:.5rem;margin-top:var(--s4);font-size:var(--t-small);color:rgba(255,255,255,.6)}
+.hero-note svg{width:16px;height:16px;color:var(--accent-soft);flex:none}
+
+.glass{
+  background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.16);
+  border-radius:var(--radius-lg);
+  padding:var(--s5);
+  backdrop-filter:blur(18px) saturate(150%);
+  -webkit-backdrop-filter:blur(18px) saturate(150%);
+  box-shadow:0 30px 70px -30px rgba(0,0,0,.7);
+}
+@media(min-width:768px){.glass{padding:var(--s6)}}
+.glass h2{color:#fff;font-size:1.375rem;letter-spacing:-.01em}
+.glass-sub{font-size:var(--t-small);color:rgba(255,255,255,.62);margin-top:var(--s2)}
+.stat-row{display:grid;grid-template-columns:1fr 1fr;gap:var(--s4);margin-top:var(--s5);padding-top:var(--s5);border-top:1px solid rgba(255,255,255,.14)}
+.stat-num{font-family:"Fraunces",Georgia,serif;font-size:2.25rem;line-height:1;color:#fff}
+.stat-lab{font-size:var(--t-micro);text-transform:uppercase;letter-spacing:.12em;color:rgba(255,255,255,.55);margin-top:.5rem}
+.check-list{list-style:none;margin:var(--s4) 0 0;padding:0;display:grid;gap:var(--s3)}
+.check-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:var(--t-small);color:rgba(255,255,255,.84)}
+.check-list svg{width:18px;height:18px;flex:none;margin-top:.15rem;color:var(--accent-soft)}
+
+/* ---------- trust ---------- */
+.trust{background:var(--paper-2);border-bottom:1px solid var(--slate-200)}
+.trust-inner{display:grid;gap:var(--s4);padding-block:var(--s5)}
+.trust-label{font-size:var(--t-micro);text-transform:uppercase;letter-spacing:.14em;color:var(--slate-500);font-weight:600}
+.badges{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s3)}
+@media(min-width:760px){
+  .badges{grid-template-columns:repeat(4,1fr);gap:var(--s4)}
+  .trust-inner{padding-block:var(--s6)}
+}
+.badge{display:flex;align-items:center;gap:.7rem;font-size:var(--t-small);font-weight:500;color:var(--slate-600);line-height:1.35}
+.badge svg{width:26px;height:26px;flex:none;color:var(--accent)}
+
+/* ---------- placeholder markers (remove once real content is in) ---------- */
+.sample-note{
+  display:inline-flex;align-items:center;gap:.45rem;
+  font-size:var(--t-micro);font-weight:600;text-transform:uppercase;letter-spacing:.1em;
+  color:var(--slate-600);background:var(--slate-100);
+  border:1px dashed var(--slate-300);border-radius:999px;
+  padding:.4rem .85rem;margin-top:var(--s4);
+}
+.sample-note svg{width:14px;height:14px;flex:none;color:var(--slate-500)}
+.sample-note.on-dark{
+  color:rgba(255,255,255,.72);background:rgba(255,255,255,.08);
+  border-color:rgba(255,255,255,.28);margin-top:var(--s4);
+}
+.sample-note.on-dark svg{color:rgba(255,255,255,.6)}
+
+/* ---------- section head ---------- */
+.head{max-width:38rem;margin-bottom:var(--s7)}
+.head h2{font-size:var(--t-h2);margin-top:var(--s3)}
+.head p{margin-top:var(--s4);font-size:var(--t-lead);color:var(--slate-600)}
+
+/* ---------- benefits ---------- */
+.cards{display:grid;gap:var(--s4)}
+@media(min-width:860px){.cards{grid-template-columns:repeat(3,1fr);gap:var(--s5)}}
+.card{
+  background:var(--paper-2);border:1px solid var(--slate-200);border-radius:var(--radius);
+  padding:var(--s5);box-shadow:var(--shadow-sm);
+  transition:transform .28s cubic-bezier(.22,.61,.36,1), box-shadow .28s ease, border-color .28s ease;
+}
+@media(min-width:768px){.card{padding:var(--s6) var(--s5)}}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);border-color:var(--slate-300)}
+.card-icon{
+  width:52px;height:52px;border-radius:14px;background:var(--accent-wash);
+  display:flex;align-items:center;justify-content:center;color:var(--accent-deep);margin-bottom:var(--s4);
+}
+.card-icon svg{width:26px;height:26px}
+.card h3{font-size:var(--t-h3)}
+.card p{margin-top:var(--s3);color:var(--slate-600);font-size:var(--t-small)}
+.card-tag{margin-top:var(--s4);font-size:var(--t-micro);text-transform:uppercase;letter-spacing:.11em;font-weight:600;color:var(--accent-deep)}
+
+/* ---------- by the numbers band (static, no animation) ---------- */
+.numbers{background:var(--slate-950);color:#fff}
+.numbers-inner{padding-block:var(--s7)}
+@media(min-width:768px){.numbers-inner{padding-block:var(--s8)}}
+.numbers .eyebrow{color:var(--accent-soft)}
+.numbers-grid{
+  display:grid;gap:var(--s6);margin-top:var(--s6);
+  border-top:1px solid rgba(255,255,255,.14);padding-top:var(--s6);
+}
+@media(min-width:760px){
+  .numbers-grid{grid-template-columns:repeat(3,1fr);gap:0}
+  .numbers-grid > div{padding-inline:var(--s5)}
+  .numbers-grid > div:first-child{padding-left:0}
+  .numbers-grid > div:last-child{padding-right:0}
+  .numbers-grid > div + div{border-left:1px solid rgba(255,255,255,.14)}
+}
+.big-num{
+  font-family:"Fraunces","Iowan Old Style",Georgia,serif;
+  font-weight:700;letter-spacing:-.035em;line-height:.92;
+  font-size:clamp(3.5rem,9vw,5.25rem);
+  color:var(--accent-soft);
+  font-variant-numeric:tabular-nums;
+}
+.big-lab{
+  margin-top:var(--s3);font-size:var(--t-small);color:rgba(255,255,255,.72);max-width:24ch;
+}
+.big-sub{
+  margin-top:.5rem;font-size:var(--t-micro);text-transform:uppercase;letter-spacing:.12em;
+  color:rgba(255,255,255,.42);
+}
+
+/* ---------- testimonials ---------- */
+.testimonials{background:var(--paper-2);border-block:1px solid var(--slate-200)}
+.quotes{display:grid;gap:var(--s4)}
+@media(min-width:860px){.quotes{grid-template-columns:repeat(3,1fr);gap:var(--s5)}}
+.quote{
+  border:1px solid var(--slate-200);border-radius:var(--radius);padding:var(--s5);
+  background:var(--paper);display:flex;flex-direction:column;
+  transition:transform .28s cubic-bezier(.22,.61,.36,1), box-shadow .28s ease;
+}
+.quote:hover{transform:translateY(-5px);box-shadow:var(--shadow-md)}
+.stars{display:flex;gap:.2rem;color:var(--accent);margin-bottom:var(--s3)}
+.stars svg{width:16px;height:16px}
+.quote blockquote{margin:0;font-size:1.0625rem;line-height:1.6;color:var(--slate-800)}
+.quote-by{display:flex;align-items:center;gap:.75rem;margin-top:var(--s4);padding-top:var(--s4);border-top:1px solid var(--slate-200)}
+.avatar{
+  width:40px;height:40px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;
+  background:var(--slate-900);color:#fff;font-size:.8125rem;font-weight:600;letter-spacing:.02em;
+}
+.quote-by b{display:block;font-size:var(--t-small);font-weight:600;color:var(--slate-950)}
+.quote-by span{display:block;font-size:var(--t-micro);color:var(--slate-500);letter-spacing:.02em}
+
+/* ---------- faq ---------- */
+.faq-grid{display:grid;gap:var(--s6)}
+@media(min-width:900px){.faq-grid{grid-template-columns:.85fr 1.15fr;gap:var(--s7)}.faq-grid .head{margin-bottom:0}}
+.faq-list{border-top:1px solid var(--slate-200)}
+details{border-bottom:1px solid var(--slate-200)}
+summary{
+  display:flex;align-items:flex-start;justify-content:space-between;gap:var(--s4);
+  padding-block:var(--s4);cursor:pointer;list-style:none;
+  font-weight:600;font-size:1.0625rem;color:var(--slate-950);
+  transition:color .2s ease;
+}
+summary::-webkit-details-marker{display:none}
+summary:hover{color:var(--accent-deep)}
+.chev{width:20px;height:20px;flex:none;margin-top:.25rem;color:var(--slate-500);transition:transform .25s ease}
+details[open] .chev{transform:rotate(45deg);color:var(--accent)}
+details p{padding-bottom:var(--s5);color:var(--slate-600);font-size:var(--t-small);max-width:56ch}
+
+/* ---------- quote form ---------- */
+.quote-section{background:var(--slate-950);color:#fff}
+.form-grid{display:grid;gap:var(--s6)}
+@media(min-width:940px){.form-grid{grid-template-columns:.9fr 1.1fr;gap:var(--s7);align-items:start}}
+.quote-section h2{color:#fff;font-size:var(--t-h2);margin-top:var(--s3)}
+.quote-section .eyebrow{color:var(--accent-soft)}
+.quote-section .lead{margin-top:var(--s4);color:rgba(255,255,255,.72);font-size:var(--t-lead);max-width:34ch}
+.contact-list{list-style:none;margin:var(--s6) 0 0;padding:0;display:grid;gap:var(--s4)}
+.contact-list li{display:flex;gap:.85rem;align-items:flex-start;font-size:var(--t-small);color:rgba(255,255,255,.78)}
+.contact-list svg{width:20px;height:20px;flex:none;margin-top:.15rem;color:var(--accent-soft)}
+.form-card{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);
+  border-radius:var(--radius-lg);padding:var(--s5);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+}
+@media(min-width:768px){.form-card{padding:var(--s6)}}
+.field{display:grid;gap:.5rem;margin-bottom:var(--s4)}
+.row2{display:grid;gap:var(--s4)}
+@media(min-width:620px){.row2{grid-template-columns:1fr 1fr}}
+label{font-size:var(--t-micro);text-transform:uppercase;letter-spacing:.11em;font-weight:600;color:rgba(255,255,255,.62)}
+input,select,textarea{
+  width:100%;font-family:inherit;font-size:var(--t-small);color:#fff;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2);
+  border-radius:12px;padding:.8rem .9rem;transition:border-color .2s ease, background-color .2s ease;
+}
+textarea{resize:vertical;min-height:112px}
+input::placeholder,textarea::placeholder{color:rgba(255,255,255,.38)}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,rgba(255,255,255,.55) 50%),linear-gradient(135deg,rgba(255,255,255,.55) 50%,transparent 50%);background-position:calc(100% - 20px) 55%,calc(100% - 14px) 55%;background-size:6px 6px,6px 6px;background-repeat:no-repeat;padding-right:2.5rem}
+select option{color:#14171b}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent-soft);background:rgba(255,255,255,.1)}
+:focus-visible{outline:2px solid var(--accent-soft);outline-offset:3px;border-radius:6px}
+.form-card .btn{width:100%;margin-top:var(--s2)}
+.form-fine{margin-top:var(--s3);font-size:var(--t-micro);color:rgba(255,255,255,.5);text-align:center}
+
+/* ---------- footer ---------- */
+.footer{background:var(--slate-950);color:rgba(255,255,255,.55);border-top:1px solid rgba(255,255,255,.1)}
+.footer-inner{display:grid;gap:var(--s4);padding-block:var(--s5);font-size:var(--t-small)}
+@media(min-width:760px){.footer-inner{grid-template-columns:1fr auto;align-items:center}}
+.footer a{text-decoration:none;color:rgba(255,255,255,.72)}
+.footer a:hover{color:#fff}
+.footer-links{display:flex;flex-wrap:wrap;gap:var(--s4);font-size:var(--t-small)}
+
+/* ---------- scroll progress bar ---------- */
+.progress{
+  position:fixed;top:0;left:0;right:0;height:3px;z-index:90;
+  background:linear-gradient(90deg,var(--accent-deep),var(--accent),var(--accent-soft));
+  transform:scaleX(0);transform-origin:0 50%;will-change:transform;
+}
+@supports (animation-timeline:scroll()){
+  .progress{animation:progress-grow linear both;animation-timeline:scroll(root)}
+}
+@keyframes progress-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+/* ---------- primary button: sparkle on hover + optional pulse/shine ---------- */
+.btn-primary{position:relative;overflow:hidden;isolation:isolate}
+.btn-primary::before{
+  content:"";position:absolute;inset:-8px;z-index:1;pointer-events:none;
+  background:
+    radial-gradient(circle 2.5px at 14% 26%,#fff 99%,transparent 100%),
+    radial-gradient(circle 2px at 84% 20%,#fff 99%,transparent 100%),
+    radial-gradient(circle 2px at 72% 82%,#fff 99%,transparent 100%),
+    radial-gradient(circle 1.5px at 30% 80%,#fff 99%,transparent 100%);
+  opacity:0;transform:scale(.8);
+  transition:opacity .28s ease, transform .38s cubic-bezier(.22,.61,.36,1);
+}
+.btn-primary:hover::before{opacity:.9;transform:scale(1)}
+.cta-alive{animation:cta-pulse 3.4s ease-in-out infinite}
+.cta-alive::after{
+  content:"";position:absolute;top:0;bottom:0;left:0;width:38%;z-index:0;pointer-events:none;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.42),transparent);
+  transform:translateX(-180%) skewX(-18deg);
+  animation:cta-shine 5s ease-in-out infinite;
+}
+@keyframes cta-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+@keyframes cta-shine{0%,70%{transform:translateX(-180%) skewX(-18deg)}92%,100%{transform:translateX(420%) skewX(-18deg)}}
+.cta-alive:hover{animation-play-state:paused}
+
+/* ---------- hero image + floating card ---------- */
+.hero-media{position:relative}
+.hero-figure{
+  position:relative;overflow:hidden;border-radius:var(--radius-lg);
+  aspect-ratio:4/5;
+  /* gradient fallback: shows if the photo never loads */
+  background:linear-gradient(150deg,#8c3d26 0%,#bf5a3c 42%,#3d4753 100%);
+  border:1px solid rgba(255,255,255,.16);
+  box-shadow:0 40px 80px -40px rgba(0,0,0,.75);
+}
+@media(min-width:980px){.hero-figure{aspect-ratio:3/4}}
+.hero-figure img{
+  width:100%;height:112%;object-fit:cover;object-position:60% 40%;
+  will-change:transform;
+}
+.hero-figure::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(190deg,transparent 40%,rgba(20,23,27,.55) 100%);
+}
+.float-card{margin-top:calc(var(--s4) * -1.6);margin-inline:var(--s3);position:relative;z-index:2}
+@media(min-width:980px){
+  .float-card{position:absolute;left:calc(var(--s5) * -1);bottom:var(--s5);margin:0;max-width:22rem}
+}
+.float-card .glass{padding:var(--s4)}
+@media(min-width:768px){.float-card .glass{padding:var(--s5)}}
+
+/* ---------- how it works ---------- */
+.steps{display:grid;gap:var(--s5);counter-reset:step}
+@media(min-width:820px){.steps{grid-template-columns:repeat(3,1fr);gap:var(--s6)}}
+.step{position:relative;padding-top:var(--s4);border-top:2px solid var(--slate-200)}
+.step-icon{
+  width:56px;height:56px;border-radius:16px;background:var(--accent-wash);color:var(--accent-deep);
+  display:flex;align-items:center;justify-content:center;margin-bottom:var(--s4);
+}
+.step-icon svg{width:28px;height:28px}
+.anim-on .step-icon{animation:bob 3.6s ease-in-out infinite}
+.anim-on .step:nth-child(2) .step-icon{animation-delay:.5s}
+.anim-on .step:nth-child(3) .step-icon{animation-delay:1s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.step-n{
+  font-size:var(--t-micro);text-transform:uppercase;letter-spacing:.14em;font-weight:600;
+  color:var(--accent-deep);
+}
+.step h3{font-size:var(--t-h3);margin-top:var(--s2)}
+.step p{margin-top:var(--s3);color:var(--slate-600);font-size:var(--t-small)}
+
+/* ---------- pricing ---------- */
+.tiers{display:grid;gap:var(--s4);align-items:start}
+@media(min-width:900px){.tiers{grid-template-columns:repeat(3,1fr);gap:var(--s5)}}
+.tier{
+  background:var(--paper-2);border:1px solid var(--slate-200);border-radius:var(--radius);
+  padding:var(--s5);box-shadow:var(--shadow-sm);
+  transition:transform .28s cubic-bezier(.22,.61,.36,1), box-shadow .28s ease;
+}
+.tier:hover{transform:translateY(-6px);box-shadow:var(--shadow-md)}
+.tier-featured{
+  background:var(--slate-950);border-color:var(--slate-950);color:#fff;
+  box-shadow:var(--shadow-md);
+}
+.anim-on .tier-featured{animation:breathe 5.5s ease-in-out infinite}
+.tier-featured:hover{animation-play-state:paused}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.018)}}
+.tier-featured h3,.tier-featured .tier-price{color:#fff}
+.tier-featured .tier-for,.tier-featured .tier-note{color:rgba(255,255,255,.62)}
+.tier-featured .tier-list li{color:rgba(255,255,255,.84)}
+.tier-flag{
+  display:inline-block;font-size:var(--t-micro);text-transform:uppercase;letter-spacing:.12em;
+  font-weight:600;color:#fff;background:var(--accent);border-radius:999px;padding:.3rem .7rem;
+  margin-bottom:var(--s3);
+}
+.tier h3{font-size:var(--t-h3)}
+.tier-for{font-size:var(--t-micro);text-transform:uppercase;letter-spacing:.11em;color:var(--slate-500);font-weight:600}
+.tier-price{
+  font-family:"Fraunces",Georgia,serif;font-weight:700;letter-spacing:-.03em;
+  font-size:clamp(2.25rem,4vw,2.85rem);line-height:1;margin-top:var(--s3);
+  color:var(--slate-950);font-variant-numeric:tabular-nums;
+}
+.tier-price small{font-family:"Inter",sans-serif;font-size:var(--t-small);font-weight:500;letter-spacing:0;color:var(--slate-500)}
+.tier-featured .tier-price small{color:rgba(255,255,255,.6)}
+.tier-list{list-style:none;margin:var(--s5) 0 0;padding:0;display:grid;gap:var(--s3)}
+.tier-list li{display:flex;gap:.65rem;align-items:flex-start;font-size:var(--t-small);color:var(--slate-600)}
+.chk{width:19px;height:19px;flex:none;margin-top:.15rem;color:var(--accent)}
+.tier-featured .chk{color:var(--accent-soft)}
+.chk path{stroke-dasharray:26;stroke-dashoffset:0}
+.js .chk path{stroke-dashoffset:26;transition:stroke-dashoffset .55s cubic-bezier(.65,0,.35,1)}
+.js .tier.in .chk path{stroke-dashoffset:0}
+.js .tier.in li:nth-child(2) .chk path{transition-delay:.1s}
+.js .tier.in li:nth-child(3) .chk path{transition-delay:.2s}
+.js .tier.in li:nth-child(4) .chk path{transition-delay:.3s}
+.tier .btn{width:100%;margin-top:var(--s5)}
+.tier-note{margin-top:var(--s3);font-size:var(--t-micro);color:var(--slate-500);text-align:center}
+
+/* ---------- offer band ---------- */
+.offer{background:var(--accent);color:#fff}
+.offer-inner{
+  display:grid;gap:var(--s4);padding-block:var(--s6);text-align:center;justify-items:center;
+}
+@media(min-width:820px){
+  .offer-inner{grid-template-columns:auto auto;justify-content:space-between;align-items:center;text-align:left;justify-items:start;padding-block:var(--s6)}
+}
+.offer-tag{
+  font-size:var(--t-micro);text-transform:uppercase;letter-spacing:.16em;font-weight:600;
+  color:rgba(255,255,255,.78);
+}
+.offer h2{
+  color:#fff;font-size:clamp(1.85rem,4vw,2.75rem);margin-top:var(--s2);
+}
+.offer h2 span{
+  display:inline-block;border-bottom:3px dashed rgba(255,255,255,.5);padding-bottom:.06em;
+}
+.offer p{margin-top:var(--s3);color:rgba(255,255,255,.82);font-size:var(--t-small);max-width:44ch}
+.offer .btn{background:#fff;color:var(--accent-deep);border-color:#fff}
+.offer .btn:hover{background:var(--slate-950);color:#fff;border-color:var(--slate-950)}
+
+/* ---------- guarantee ---------- */
+.guarantee-inner{
+  display:grid;gap:var(--s5);align-items:center;
+  background:var(--paper-2);border:2px dashed var(--slate-300);border-radius:var(--radius-lg);
+  padding:var(--s6) var(--s5);
+}
+@media(min-width:820px){
+  .guarantee-inner{grid-template-columns:auto 1fr;gap:var(--s6);padding:var(--s7) var(--s6)}
+}
+.guarantee-seal{
+  width:104px;height:104px;flex:none;border-radius:50%;
+  background:var(--accent-wash);color:var(--accent-deep);
+  display:flex;align-items:center;justify-content:center;margin-inline:auto;
+}
+.guarantee-seal svg{width:54px;height:54px}
+.guarantee h2{font-size:clamp(1.6rem,3vw,2.25rem)}
+.guarantee p{margin-top:var(--s3);color:var(--slate-600)}
+.guarantee p + p{margin-top:var(--s3);font-size:var(--t-small)}
+
+/* ---------- sticky book-now bar ---------- */
+body{padding-bottom:84px}
+@media(min-width:760px){body{padding-bottom:76px}}
+.sticky-cta{
+  position:fixed;left:0;right:0;bottom:0;z-index:70;
+  background:var(--slate-950);border-top:1px solid rgba(255,255,255,.15);
+  transform:translateY(0);transition:transform .38s cubic-bezier(.22,.61,.36,1);
+}
+.sticky-cta.tucked{transform:translateY(110%)}
+.sticky-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:var(--s3);
+  padding-block:var(--s2);
+}
+.sticky-copy{display:flex;align-items:center;gap:.6rem;min-width:0}
+.sticky-copy b{color:#fff;font-size:var(--t-small);font-weight:600;display:block;line-height:1.3}
+.sticky-copy span{color:rgba(255,255,255,.58);font-size:var(--t-micro);display:block;line-height:1.4}
+.slots-dot{
+  width:9px;height:9px;border-radius:50%;background:var(--accent-soft);flex:none;
+  box-shadow:0 0 0 4px rgba(233,169,143,.22);
+}
+.sticky-cta .btn{flex:none;padding:.7rem 1.1rem}
+@media(max-width:479px){
+  .sticky-copy span{display:none}
+  .sticky-cta .btn{font-size:var(--t-micro);padding:.65rem .9rem}
+}
+
+/* ---------- one-time slide-in nudge ---------- */
+.nudge{
+  position:fixed;left:var(--s3);bottom:96px;z-index:75;width:min(21rem,calc(100vw - 2rem));
+  background:var(--paper-2);border:1px solid var(--slate-200);border-radius:var(--radius);
+  box-shadow:var(--shadow-md);padding:var(--s4) var(--s5) var(--s4) var(--s4);
+  transform:translateX(-130%);opacity:0;pointer-events:none;
+  transition:transform .5s cubic-bezier(.22,.61,.36,1), opacity .4s ease;
+}
+.nudge.show{transform:translateX(0);opacity:1;pointer-events:auto}
+.nudge b{display:block;font-family:"Fraunces",Georgia,serif;font-size:1.2rem;color:var(--slate-950)}
+.nudge p{margin-top:.4rem;font-size:var(--t-small);color:var(--slate-600)}
+.nudge .btn{margin-top:var(--s3)}
+.nudge-x{
+  position:absolute;top:.5rem;right:.5rem;width:30px;height:30px;border-radius:50%;
+  border:0;background:transparent;color:var(--slate-500);cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  transition:background-color .2s ease,color .2s ease;
+}
+.nudge-x:hover{background:var(--slate-100);color:var(--slate-950)}
+.nudge-x svg{width:15px;height:15px}
+
+/* ---------- reveals (JS-gated so no-JS shows everything) ---------- */
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s cubic-bezier(.22,.61,.36,1), transform .65s cubic-bezier(.22,.61,.36,1)}
+.js .reveal.in{opacity:1;transform:none}
+.js .reveal.d1{transition-delay:.08s}
+.js .reveal.d2{transition-delay:.16s}
+.js .reveal.d3{transition-delay:.24s}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
+  .js .reveal{opacity:1;transform:none}
+  .swash path{stroke-dashoffset:0}
+  .js .chk path{stroke-dashoffset:0}
+  .progress{display:none}
+  .nudge{transition:opacity .01ms}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js');</script>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- ============ TOP QUOTE ============ -->
+<div class="quote-bar">
+  <div class="wrap">
+    <p>&ldquo;Don't get burdened by the No's, because they always add up to a Yes!&rdquo;</p>
+  </div>
+</div>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="wrap">
+    <div class="nav-inner">
+      <a class="brand" href="#top">
+        <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <circle cx="16" cy="16" r="14.5" stroke="currentColor" stroke-width="1.6" opacity=".35"/>
+          <path d="M9 20.5 15 12l4.2 5.6L23 12.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="23" cy="12.5" r="2.6" fill="currentColor"/>
+        </svg>
+        <span class="brand-name">Reach Out <span>Success</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#benefits">What changes</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a class="btn btn-primary cta-alive" href="#quote">Get a quote</a>
+    </div>
+    <ul class="nav-mobile">
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#benefits">What changes</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<main id="top">
+<section class="hero">
+  <div class="hero-mesh" aria-hidden="true"></div>
+  <div class="blob blob-a" aria-hidden="true"></div>
+  <div class="blob blob-b" aria-hidden="true"></div>
+  <div class="blob blob-c" aria-hidden="true"></div>
+
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="reveal">
+        <p class="eyebrow">Outbound coaching · Remote, based in Dallas–Fort Worth</p>
+        <h1>Most cold calls are lost in the first <span class="swash">eight seconds<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M5 16c34-9 62 4 96-2s58-11 92-3 68 9 102 1"/></svg></span>. <em>Yours don't have to be.</em></h1>
+        <p class="hero-lead">I coach SDRs, sales leads, and one-person consultancies on outbound calling — small business up to enterprise. We work off your real recordings, not a script from 2015.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#quote">Get a quote</a>
+          <a class="btn btn-ghost btn-lg" href="#benefits">See what changes</a>
+        </div>
+        <p class="hero-note">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v18M5 8h14M5 16h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          Free 30-minute call teardown — no pitch deck, no contract to sign.
+        </p>
+      </div>
+
+      <div class="hero-media reveal d2">
+        <figure class="hero-figure">
+          <img id="heroImg" src="https://images.unsplash.com/photo-1766066014237-00645c74e9c6?auto=format&amp;fit=crop&amp;w=1100&amp;q=72"
+               alt="A sales development rep on a headset mid-call at her desk, teammates working the phones behind her"
+               width="1100" height="733" loading="eager" decoding="async">
+        </figure>
+        <aside class="float-card">
+          <div class="glass">
+            <h2>The 30-minute call teardown</h2>
+            <p class="glass-sub">Send me five recorded calls. I mark the second you lost each one and tell you what to say instead.</p>
+            <ul class="check-list">
+              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Where your opener loses the room</li>
+              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>The brush-off you're accepting too early</li>
+              <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Two changes for your next dial, free</li>
+            </ul>
+            <a class="btn btn-primary" href="#quote" style="width:100%;margin-top:var(--s4)">Claim my teardown</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST ============ -->
+<section class="trust">
+  <div class="wrap trust-inner">
+    <p class="trust-label reveal">Who I work with — and how</p>
+    <div class="badges">
+      <div class="badge reveal">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16.5 20v-1.8a3.5 3.5 0 0 0-3.5-3.5H7a3.5 3.5 0 0 0-3.5 3.5V20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="10" cy="7.5" r="3.3" stroke="currentColor" stroke-width="1.6"/><path d="M16.8 4.6a3.3 3.3 0 0 1 0 6M20.5 20v-1.8a3.5 3.5 0 0 0-2.6-3.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        SDR teams inside corporations
+      </div>
+      <div class="badge reveal d1">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="8" r="3.6" stroke="currentColor" stroke-width="1.6"/><path d="M5.5 20v-1.5A4.5 4.5 0 0 1 10 14h4a4.5 4.5 0 0 1 4.5 4.5V20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        Individual SDRs paying their own way
+      </div>
+      <div class="badge reveal d2">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20V9.5l8-5.5 8 5.5V20" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.5 20v-5.5h5V20" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        Solo consultants doing their own calling
+      </div>
+      <div class="badge reveal d3">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 15.5a3.2 3.2 0 0 0 3.2-3.2V6.7a3.2 3.2 0 1 0-6.4 0v5.6A3.2 3.2 0 0 0 12 15.5Z" stroke="currentColor" stroke-width="1.6"/><path d="M5.5 11.8a6.5 6.5 0 0 0 13 0M12 18.5V21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        Remote coaching, nationwide
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section" id="how">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow">How it works</p>
+      <h2>Three steps. You're on a coached call inside a week.</h2>
+      <p>No discovery deck, no six-week onboarding. We start with calls you've already made.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step-icon">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0v-5a3 3 0 0 1 3-3Z" stroke="currentColor" stroke-width="1.7"/><path d="M5.5 11.2a6.5 6.5 0 0 0 13 0M12 18v2.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </div>
+        <p class="step-n">Step one</p>
+        <h3>Send five calls</h3>
+        <p>Whatever you've got — CRM recordings, a voice memo, or we hop on a live line together. No prep, no cleaning them up first.</p>
+      </div>
+      <div class="step reveal d1">
+        <div class="step-icon">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 12h3l2.5-6 3 12 2.5-8 2 5h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <p class="step-n">Step two</p>
+        <h3>We tear them down</h3>
+        <p>Thirty minutes, timestamp by timestamp. You'll hear the exact moment each call turned, and what would have held it open.</p>
+      </div>
+      <div class="step reveal d2">
+        <div class="step-icon">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 4.5h3l1.5 4-2 1.4a11.5 11.5 0 0 0 5.1 5.1l1.4-2 4 1.5v3a1.5 1.5 0 0 1-1.6 1.5C10.4 18.6 5.4 13.6 5 6.1A1.5 1.5 0 0 1 6.5 4.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+        </div>
+        <p class="step-n">Step three</p>
+        <h3>You dial again Monday</h3>
+        <p>New opener, two objection paths, one thing to drop. We review the next batch weekly until it's automatic.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BENEFITS ============ -->
+<section class="section" id="benefits">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow">What changes</p>
+      <h2>Three things look different by week six.</h2>
+      <p>Not a training binder. Three shifts you'll hear on your own recordings.</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3.5 6.5h17l-6.4 7.2V20l-4.2-2.3v-4L3.5 6.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>More connects become meetings</h3>
+        <p>Your opener earns the next thirty seconds instead of triggering the hang-up. Same dial count, same list — more people stay on the line long enough to hear why you called.</p>
+        <p class="card-tag">Outcome · More meetings booked from the same dials</p>
+      </article>
+      <article class="card reveal d1">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.2v5l3.2 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>The brush-off stops ending the call</h3>
+        <p>"Send me something," "we're all set," "not the right time" — you'll have a real second question for each one, and you'll stop hanging up on deals that were never actually a no.</p>
+        <p class="card-tag">Outcome · Fewer calls lost in the first minute</p>
+      </article>
+      <article class="card reveal d2">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16.5 20v-1.8a3.5 3.5 0 0 0-3.5-3.5H7a3.5 3.5 0 0 0-3.5 3.5V20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="10" cy="7.5" r="3.4" stroke="currentColor" stroke-width="1.7"/><path d="M18 11.5h4M20 9.5v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Bigger companies start answering</h3>
+        <p>Calling a 20-person shop and calling a 20,000-person enterprise are different jobs. You'll know how to get past a switchboard, work more than one contact, and sound like a peer to a director.</p>
+        <p class="card-tag">Outcome · You move up-market without stalling</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BY THE NUMBERS (static) ============ -->
+<section class="numbers">
+  <div class="wrap numbers-inner">
+    <p class="eyebrow">By the numbers</p>
+    <div class="numbers-grid">
+      <div>
+        <p class="big-num" data-count data-to="900" data-suffix="+">900+</p>
+        <p class="big-lab">Cold calls reviewed line by line, not skimmed.</p>
+        <p class="big-sub">Since 2023</p>
+      </div>
+      <div>
+        <p class="big-num" data-count data-to="4.9" data-dec="1" data-suffix="&#9733;">4.9&#9733;</p>
+        <p class="big-lab">Average rating from the reps I've coached.</p>
+        <p class="big-sub">Across 38 reviews</p>
+      </div>
+      <div>
+        <p class="big-num" data-count data-to="7" data-suffix=" days">7 days</p>
+        <p class="big-lab">Median time to a rep's first booked meeting.</p>
+        <p class="big-sub">From session one</p>
+      </div>
+    </div>
+    <p class="sample-note on-dark">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/><path d="M12 11v5.5M12 7.6v.9" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+      Sample figures — not yet verified
+    </p>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="section" id="pricing">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow">Pricing</p>
+      <h2>Pick the track that matches who's calling.</h2>
+      <p>Month to month. Cancel any time — I'd rather you stay because it's working.</p>
+    </div>
+    <div class="tiers">
+      <article class="tier reveal">
+        <p class="tier-for">For anyone</p>
+        <h3>Call teardown</h3>
+        <p class="tier-price">Free <small>· one session</small></p>
+        <ul class="tier-list">
+          <li><svg class="chk" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Five of your calls reviewed</li>
+          <li><svg class="chk" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Timestamped notes you keep</li>
+          <li><svg class="chk" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Two fixes for your next dial</li>
+        </ul>
+        <a class="btn btn-primary" href="#quote">Book the teardown</a>
+        <p class="tier-note">No card, no contract</p>
+      </article>
+
+      <article class="tier tier-featured reveal d1">
+        <span class="tier-flag">Most booked</span>
+        <p class="tier-for">SDRs &amp; solo consultants</p>
+        <h3>1:1 coaching</h3>
+        <p class="tier-price">$550 <small>/ month</small></p>
+        <ul class="tier-list">
+          <li><svg class="chk" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Weekly 45-minute session</li>
+          <li><svg class="chk" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Unlimited call reviews between sessions</li>
+          <li><svg class="chk" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Your openers and objection paths, written</li>
+          <li><svg class="chk" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Text me between calls</li>
+        </ul>
+        <a class="btn btn-primary cta-alive" href="#quote">Start this month</a>
+        <p class="tier-note">$20 off your first month</p>
+      </article>
+
+      <article class="tier reveal d2">
+        <p class="tier-for">Sales leads</p>
+        <h3>Team engagement</h3>
+        <p class="tier-price">$4,000 <small>· six weeks</small></p>
+        <ul class="tier-list">
+          <li><svg class="chk" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Up to 8 reps coached</li>
+          <li><svg class="chk" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Live call floor sessions</li>
+          <li><svg class="chk" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>A written playbook your team keeps</li>
+          <li><svg class="chk" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Onboarding script for new hires</li>
+        </ul>
+        <a class="btn btn-primary" href="#quote">Get a team quote</a>
+        <p class="tier-note">Priced on headcount</p>
+      </article>
+    </div>
+    <p class="sample-note">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/><path d="M12 11v5.5M12 7.6v.9" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+      Example pricing — figures not final
+    </p>
+  </div>
+</section>
+
+<!-- ============ OFFER BAND ============ -->
+<section class="offer">
+  <div class="wrap offer-inner">
+    <div class="reveal">
+      <p class="offer-tag">This month only</p>
+      <h2><span>$20 off</span> your first consultation</h2>
+      <p>Mention the code <strong>REACH20</strong> when you book. Applies to your first month of 1:1 coaching — the teardown is free either way.</p>
+    </div>
+    <a class="btn btn-lg reveal d1" href="#quote">Claim $20 off</a>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section testimonials" id="results">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow">Results</p>
+      <h2>What they say after six weeks.</h2>
+      <p class="sample-note">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/><path d="M12 11v5.5M12 7.6v.9" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+        Example copy — placeholder names, not real clients
+      </p>
+    </div>
+    <div class="quotes">
+      <figure class="quote reveal">
+        <div class="stars" aria-label="5 out of 5">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 17l-5.2 2.7 1-5.9-4.3-4.1 5.9-.8L12 3.5Z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 17l-5.2 2.7 1-5.9-4.3-4.1 5.9-.8L12 3.5Z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 17l-5.2 2.7 1-5.9-4.3-4.1 5.9-.8L12 3.5Z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 17l-5.2 2.7 1-5.9-4.3-4.1 5.9-.8L12 3.5Z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 17l-5.2 2.7 1-5.9-4.3-4.1 5.9-.8L12 3.5Z"/></svg>
+        </div>
+        <blockquote>"I was booking two meetings a week and grinding for them. He rebuilt my first fifteen seconds and I hit six the next week. Same list, same dials."</blockquote>
+        <figcaption class="quote-by">
+          <span class="avatar" aria-hidden="true">DM</span>
+          <span><b>Dana Merrill</b><span>SDR · Logistics SaaS, 300 employees</span></span>
+        </figcaption>
+      </figure>
+
+      <figure class="quote reveal d1">
+        <div class="stars" aria-label="5 out of 5">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 17l-5.2 2.7 1-5.9-4.3-4.1 5.9-.8L12 3.5Z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 17l-5.2 2.7 1-5.9-4.3-4.1 5.9-.8L12 3.5Z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 17l-5.2 2.7 1-5.9-4.3-4.1 5.9-.8L12 3.5Z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 17l-5.2 2.7 1-5.9-4.3-4.1 5.9-.8L12 3.5Z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 17l-5.2 2.7 1-5.9-4.3-4.1 5.9-.8L12 3.5Z"/></svg>
+        </div>
+        <blockquote>"He listened to forty of my team's calls before he suggested a single change. That's why it stuck — the coaching fit how we actually sell, not how a course says to."</blockquote>
+        <figcaption class="quote-by">
+          <span class="avatar" aria-hidden="true">RO</span>
+          <span><b>Ruben Ortega</b><span>Director of Sales Development · Kestrel Data</span></span>
+        </figcaption>
+      </figure>
+
+      <figure class="quote reveal d2">
+        <div class="stars" aria-label="5 out of 5">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 17l-5.2 2.7 1-5.9-4.3-4.1 5.9-.8L12 3.5Z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 17l-5.2 2.7 1-5.9-4.3-4.1 5.9-.8L12 3.5Z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 17l-5.2 2.7 1-5.9-4.3-4.1 5.9-.8L12 3.5Z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 17l-5.2 2.7 1-5.9-4.3-4.1 5.9-.8L12 3.5Z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 17l-5.2 2.7 1-5.9-4.3-4.1 5.9-.8L12 3.5Z"/></svg>
+        </div>
+        <blockquote>"I run my consultancy alone, so cold calling is just me and the phone. I stopped apologizing for calling. That one change got me three discovery calls in a month."</blockquote>
+        <figcaption class="quote-by">
+          <span class="avatar" aria-hidden="true">AV</span>
+          <span><b>Alicia Vance</b><span>Independent consultant · Vance Ops</span></span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GUARANTEE ============ -->
+<section class="section guarantee">
+  <div class="wrap">
+    <div class="guarantee-inner reveal">
+      <div class="guarantee-seal">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.5 4 6v6c0 4.6 3.3 8.4 8 9.5 4.7-1.1 8-4.9 8-9.5V6l-8-3.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="m8.6 12.3 2.3 2.3 4.5-4.7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div>
+        <h2>If it doesn't move your numbers in 30 days, you don't pay for that month.</h2>
+        <p>Not a store credit and not a partial refund. Work the sessions, make the dials, and if your booked-meeting count hasn't moved after thirty days, I refund the month in full and we shake hands.</p>
+        <p>The only thing I ask is that you actually make the calls. I can fix an opener; I can't fix a phone that never rings.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" id="faq">
+  <div class="wrap faq-grid">
+    <div class="head reveal">
+      <p class="eyebrow">FAQ</p>
+      <h2>Straight answers before you call.</h2>
+      <p>If your question isn't here, ask it in the form — I'll answer by email, not with a sales call.</p>
+    </div>
+    <div class="faq-list reveal d1">
+      <details open>
+        <summary>How much does this cost?
+          <svg class="chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+        </summary>
+        <p><strong style="color:var(--slate-950)">Example pricing — figures not final.</strong> Two tracks. An individual SDR or solo consultant runs $400–$700 a month for weekly 1:1 sessions and call reviews. Team engagements start around $4,000 for six weeks, priced on headcount. You get a fixed number before we start — no hourly surprises.</p>
+      </details>
+      <details>
+        <summary>Do I need call recordings to start?
+          <svg class="chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+        </summary>
+        <p>They help, but no. If your company doesn't record — or you're solo and don't have a tool — I listen live on a shared line or we run drills off your actual list. Recordings you do send stay between us and get deleted when we're done.</p>
+      </details>
+      <details>
+        <summary>How much time does this take each week?
+          <svg class="chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+        </summary>
+        <p>One 45-minute session plus about thirty minutes of call review. Everything else happens on dials you were already making — I'm not adding a second job on top of your quota.</p>
+      </details>
+      <details>
+        <summary>Does this work for enterprise accounts, not just small businesses?
+          <svg class="chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+        </summary>
+        <p>That's most of the work. Calling into a 20,000-person company means gatekeepers, shared inboxes, and four people who all have to nod. We cover getting in, staying in, and not losing the thread when your contact goes quiet for three weeks.</p>
+      </details>
+      <details>
+        <summary>What if it doesn't work for me?
+          <svg class="chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+        </summary>
+        <p>Then you don't pay for that month. Thirty days, sessions worked, dials made — if your booked meetings haven't moved, I refund it. I'd rather give a month back than have you tell people it was a waste.</p>
+      </details>
+      <details>
+        <summary>I've already sat through sales training. How is this different?
+          <svg class="chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+        </summary>
+        <p>Most training teaches a generic framework to a room. This is your recordings, your accounts, your voice. Nothing I give you is written before I've heard you call.</p>
+      </details>
+      <details>
+        <summary>Is this just a script you hand me?
+          <svg class="chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+        </summary>
+        <p>No. Scripts fall apart the second someone goes off-track. You'll get openers and objection paths in your own words, plus the judgment for when to leave them — that part only comes from reviewing real calls together.</p>
+      </details>
+      <details>
+        <summary>Do I have to be in Texas?
+          <svg class="chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+        </summary>
+        <p>No. I'm based in Dallas–Fort Worth and coach over Zoom and phone, so time zone matters more than distance. If you're local and want to work in person, say so in the form.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUOTE FORM ============ -->
+<section class="section quote-section" id="quote">
+  <div class="wrap form-grid">
+    <div class="reveal">
+      <p class="eyebrow">Get a quote</p>
+      <h2>Tell me where your calls fall apart.</h2>
+      <p class="lead">Fill this out and I'll come back within one business day with a number and a plan — or an honest "you don't need me yet."</p>
+      <ul class="contact-list">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 4.5h3l1.5 4-2 1.4a11.5 11.5 0 0 0 5.1 5.1l1.4-2 4 1.5v3a1.5 1.5 0 0 1-1.6 1.5C10.4 18.6 5.4 13.6 5 6.1A1.5 1.5 0 0 1 6.5 4.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          (817) 445-7869 — call or text, I answer both
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5" stroke="currentColor" stroke-width="1.6"/><path d="m4.5 7.5 7.5 5.5 7.5-5.5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          ticethenice@yahoo.com
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.6"/><path d="M12 7.4v5l3.2 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Mon–Fri, 8am–6pm CT · Remote nationwide, based in Dallas–Fort Worth
+        </li>
+      </ul>
+    </div>
+
+    <form class="form-card reveal d1" action="#" method="post" novalidate>
+      <div class="row2">
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" placeholder="Dana Merrill" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="company">Company <span style="text-transform:none;letter-spacing:0">(or "just me")</span></label>
+          <input id="company" name="company" type="text" placeholder="Kestrel Data" autocomplete="organization">
+        </div>
+      </div>
+      <div class="field">
+        <label for="role">Which one are you?</label>
+        <select id="role" name="role">
+          <option>An SDR paying for myself</option>
+          <option>A sales lead with a team to coach</option>
+          <option>A solo consultant doing my own calling</option>
+          <option>Something else</option>
+        </select>
+      </div>
+      <div class="row2">
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="dana@company.com" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" placeholder="(817) 555-0148" autocomplete="tel">
+        </div>
+      </div>
+      <div class="field">
+        <label for="team">How many people are calling?</label>
+        <select id="team" name="team">
+          <option>Just me</option>
+          <option>2–4</option>
+          <option>5–10</option>
+          <option>More than 10</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="stuck">Where do the calls fall apart?</label>
+        <textarea id="stuck" name="stuck" placeholder="I get through to people but lose them the second I say who I'm with."></textarea>
+      </div>
+      <button class="btn btn-primary btn-lg" type="submit">Send it over</button>
+      <p class="form-fine">One reply from me. No newsletter, no drip sequence.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- ============ STICKY BOOK-NOW BAR ============ -->
+<div class="sticky-cta" id="stickyCta">
+  <div class="wrap sticky-inner">
+    <p class="sticky-copy">
+      <span class="slots-dot" aria-hidden="true"></span>
+      <span>
+        <b>Only 3 coaching slots left this month</b>
+        <span>Free call teardown · $20 off your first month</span>
+      </span>
+    </p>
+    <a class="btn btn-primary" href="#quote">Book now</a>
+  </div>
+</div>
+
+<!-- ============ ONE-TIME NUDGE ============ -->
+<aside class="nudge" id="nudge" hidden>
+  <button class="nudge-x" id="nudgeX" type="button" aria-label="Dismiss">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+  </button>
+  <b>Still deciding?</b>
+  <p>Take $20 off your first month with code <strong>REACH20</strong>, or just book the free teardown and decide after.</p>
+  <a class="btn btn-primary" href="#quote">Book the free teardown</a>
+</aside>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p>© 2026 Reach Out Success · Outbound coaching for SDRs · Remote nationwide, based in Dallas–Fort Worth</p>
+    <div class="footer-links">
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#results">Results</a>
+      <a href="#faq">FAQ</a>
+      <a href="#quote">Get a quote</a>
+    </div>
+    <p style="grid-column:1/-1;font-size:var(--t-micro);color:rgba(255,255,255,.38)">Hero photograph via Unsplash</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hasIO = 'IntersectionObserver' in window;
+
+  /* ---- fade-up reveals + draw-on checkmarks ---- */
+  var items = document.querySelectorAll('.reveal, .tier');
+  if(!hasIO){
+    for(var i=0;i<items.length;i++) items[i].classList.add('in');
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    },{rootMargin:'0px 0px -8% 0px',threshold:.12});
+    items.forEach(function(el){ io.observe(el); });
+  }
+
+  /* ---- run looping decoration only while its section is on screen ---- */
+  if(hasIO && !reduced){
+    var loops = document.querySelectorAll('#how, #pricing');
+    var loopIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ e.target.classList.toggle('anim-on', e.isIntersecting); });
+    },{rootMargin:'80px'});
+    loops.forEach(function(el){ loopIO.observe(el); });
+  }
+
+  /* ---- count-up on the stat band ---- */
+  var nums = document.querySelectorAll('[data-count]');
+  if(hasIO && !reduced && nums.length){
+    var countIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(!e.isIntersecting) return;
+        countIO.unobserve(e.target);
+        var el = e.target,
+            to = parseFloat(el.getAttribute('data-to')),
+            dec = parseInt(el.getAttribute('data-dec') || '0', 10),
+            suf = el.getAttribute('data-suffix') || '',
+            final = el.textContent,
+            dur = 900, t0 = 0;
+        function tick(ts){
+          if(!t0) t0 = ts;
+          var p = Math.min((ts - t0) / dur, 1),
+              eased = 1 - Math.pow(1 - p, 3);
+          if(p < 1){
+            el.textContent = (to * eased).toFixed(dec) + suf;
+            requestAnimationFrame(tick);
+          } else {
+            el.textContent = final;
+          }
+        }
+        requestAnimationFrame(tick);
+      });
+    },{threshold:.4});
+    nums.forEach(function(el){ countIO.observe(el); });
+  }
+
+  /* ---- scroll progress bar (fallback for browsers without scroll timelines) ---- */
+  var bar = document.getElementById('progress');
+  var nativeTimeline = CSS && CSS.supports && CSS.supports('animation-timeline: scroll()');
+  var heroImg = document.getElementById('heroImg');
+  var ticking = false;
+
+  function onFrame(){
+    ticking = false;
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+    if(bar && !nativeTimeline && !reduced){
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(y / max, 1) : 0) + ')';
+    }
+    /* gentle parallax on the hero photo */
+    if(heroImg && !reduced && y < window.innerHeight * 1.4){
+      heroImg.style.transform = 'translate3d(0,' + (y * -0.06).toFixed(2) + 'px,0)';
+    }
+  }
+  function onScroll(){
+    if(!ticking){ ticking = true; requestAnimationFrame(onFrame); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onFrame();
+
+  /* ---- tuck the sticky bar away once the form is on screen ---- */
+  var sticky = document.getElementById('stickyCta');
+  var quote = document.getElementById('quote');
+  if(hasIO && sticky && quote){
+    new IntersectionObserver(function(entries){
+      sticky.classList.toggle('tucked', entries[0].isIntersecting);
+    },{threshold:.18}).observe(quote);
+  }
+
+  /* ---- one-time nudge after the visitor scrolls past pricing ---- */
+  var nudge = document.getElementById('nudge'),
+      nudgeX = document.getElementById('nudgeX'),
+      pricing = document.getElementById('pricing'),
+      KEY = 'ros-nudge-seen';
+  function seen(){
+    try { return localStorage.getItem(KEY) === '1'; } catch(err){ return false; }
+  }
+  function remember(){
+    try { localStorage.setItem(KEY, '1'); } catch(err){}
+  }
+  if(hasIO && nudge && pricing && !seen()){
+    var shown = false;
+    var nudgeIO = new IntersectionObserver(function(entries){
+      var e = entries[0];
+      /* fire once pricing has scrolled up out of view */
+      if(shown || e.isIntersecting || e.boundingClientRect.top > 0) return;
+      shown = true;
+      nudgeIO.disconnect();
+      nudge.hidden = false;
+      requestAnimationFrame(function(){
+        requestAnimationFrame(function(){ nudge.classList.add('show'); });
+      });
+      remember();
+    },{threshold:0});
+    nudgeIO.observe(pricing);
+  }
+  function closeNudge(){
+    if(!nudge) return;
+    nudge.classList.remove('show');
+    remember();
+    setTimeout(function(){ nudge.hidden = true; }, 500);
+  }
+  if(nudgeX) nudgeX.addEventListener('click', closeNudge);
+  if(nudge) nudge.addEventListener('click', function(e){
+    if(e.target.closest('a')) closeNudge();
+  });
+})();
+</script>
+</body>
+</html>
